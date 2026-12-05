@@ -1,0 +1,6 @@
+{
+  "name": "KrishiSetu AI",
+  "description": "AI-Powered Agricultural Selling & Marketplace Platform for Bihar Farmers and Buyers. Your Harvest, Your Market, Your Fair Price.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
